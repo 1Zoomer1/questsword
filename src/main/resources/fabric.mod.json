@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "questsword",
+  "version": "${version}",
+  "name": "Quest Sword",
+  "description": "Стартовый меч, который прокачивается квестами и получает новые способности.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [ "com.questsword.QuestSwordMod" ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
